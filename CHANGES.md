@@ -68,7 +68,7 @@ This file describes changes in the PackageManager package.
 ## 1.4.4 (2024-07-29)
 
   - Fix code changing the current directory (fixes an issue when installing
-    the `recog` package from directly its source code repository)
+    the `recog` package directly from its source code repository)
   - Allow switching off interactive mode in `InstallPackage` also when
     installing from a source code repository
   - Fix weird issues on systems with `.` in the `PATH` environment variable
